@@ -155,20 +155,3 @@ curl -s http://localhost:8080/chat   -H 'Content-Type: application/json'   -d '{
   export SPRING_AI_OPENAI_API_KEY=sk-xxxx
   ```
 
----
-
-## 📈 Roadmap  
-- [ ] Add RAG with vector DB (e.g., Chroma/FAISS).  
-- [ ] Add schema auto-refreshing.  
-- [ ] Add web-based chat UI with streaming.  
-- [ ] Support multi-turn conversations with memory.  
-
----
-
-## 🤝 Contributing  
-Contributions welcome! Please fork, create a feature branch, and submit a PR.  
-
----
-
-## 📜 License  
-MIT License. See `LICENSE` for details.  
