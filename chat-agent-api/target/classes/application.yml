@@ -1,0 +1,14 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/sales
+    username: demo
+    password: demo
+  autoconfigure:
+    exclude: org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration
+  profiles:
+    default: ollama
+app:
+  chat:
+    provider: ollama
+server:
+  port: 8080

@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://db:5432/sales
+    username: demo
+    password: demo
+  logging:
+    level:
+      org.postgresql: DEBUG
+  profiles:
+    default: ollama
+app:
+  chat:
+    provider: ollama
+server:
+  port: 8080

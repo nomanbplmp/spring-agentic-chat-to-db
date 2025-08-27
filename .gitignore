@@ -1,0 +1,50 @@
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Log Files
+*.log
+logs/
+
+# Temporary Files
+*~
+*.bak
+*.tmp
+*.swp
+temp/
+
+# IDE-specific files and folders
+.idea/             # IntelliJ IDEA
+.vscode/           # Visual Studio Code
+.project
+.classpath
+.settings/
+*.iml              # IntelliJ IDEA module files
+*.ipr              # IntelliJ IDEA project files
+*.iws              # IntelliJ IDEA workspace files
+
+# Build system specific files (e.g., Maven, Gradle)
+target/            # Maven build output
+build/             # Gradle build output
+.gradle/
+*.iml
+.DS_Store          # macOS specific
+Thumbs.db          # Windows specific
+
+# Virtual Machine crash logs
+hs_err_pid*
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# BlueJ files
+*.ctxt
+
+# Eclipse specific
+.metadata/
+bin/
+tmp/

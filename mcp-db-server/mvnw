@@ -1,0 +1,13 @@
+#!/bin/sh
+# Maven Wrapper startup
+MVNW_DIR="$(cd "$(dirname "$0")"; pwd -P)"
+WRAPPER_JAR="$MVNW_DIR/.mvn/wrapper/maven-wrapper.jar"
+WRAPPER_PROPERTIES="$MVNW_DIR/.mvn/wrapper/maven-wrapper.properties"
+if [ ! -f "$WRAPPER_JAR" ]; then
+  echo "Downloading Maven Wrapper jar..."
+  mkdir -p "$MVNW_DIR/.mvn/wrapper"
+  MVN_VERSION=$(grep -E '^distributionUrl=' "$WRAPPER_PROPERTIES" 2>/dev/null | sed 's/.*apache-maven-\(.*\)-bin.*/\1/')
+  [ -z "$MVN_VERSION" ] && MVN_VERSION="3.9.6"
+  curl -fsSL "https://repo.maven.apache.org/maven2/org/apache/maven/wrapper/maven-wrapper/3.2.0/maven-wrapper-3.2.0.jar" -o "$WRAPPER_JAR"
+fi
+exec java -classpath "$WRAPPER_JAR" -Dmaven.multiModuleProjectDirectory="$MVNW_DIR" org.apache.maven.wrapper.MavenWrapperMain "$@"
